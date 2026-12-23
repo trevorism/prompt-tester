@@ -2,6 +2,7 @@ micronaut:
   application:
     name: prompt-tester
   server:
+    thread-selection: AUTO
     http-to-https-redirect: true
   security:
     enabled: true
