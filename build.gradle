@@ -59,7 +59,7 @@ dependencies {
         exclude module:"slf4j-nop"
     }
 
-    implementation 'com.trevorism:micronaut-utility-beans:3.0.1'
+    implementation 'com.trevorism:micronaut-utility-beans:3.0.3'
     implementation 'com.trevorism:event-client:0.1.1'
     implementation 'com.google.code.gson:gson:2.15.0'
 
