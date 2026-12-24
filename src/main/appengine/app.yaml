@@ -1,6 +1,6 @@
 runtime: java25
 service: prompt-tester
-entrypoint: java -jar prompt-tester-all.jar
+entrypoint: java -XX:TieredStopAtLevel=1 -XX:AOTCache=app.aot -jar prompt-tester-all.jar
 handlers:
   - url: /.*
     secure: always
